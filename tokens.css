@@ -1,0 +1,330 @@
+/* ==========================================================================
+   Stone Paper Design System v3.2 — "Symmetric 3-Column Inset Paper"
+   Three-Layer Tokens (Primitive -> Semantic -> Component) · Light + Warm-Dark
+   Raw hex values are ONLY permitted inside this file.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+  interpolate-size: allow-keywords;
+
+  /* ------------------------------------------------------------------------
+     1. PRIMITIVE LAYER (Warm Stone Light)
+     ------------------------------------------------------------------------ */
+  --raw-white: #FFFFFF;
+  --raw-parchment: #FAF9F6;
+  --raw-well: #F4F3EE;
+  --raw-desk: #F1EFEA;
+  --raw-hover: #ECEAE3;
+  --raw-border-stone: #E2DFD7;
+  --raw-border-subtle: #EEEDE7;
+  --raw-border-hover: #CFCBC0;
+
+  --raw-espresso-950: #1C1917;
+  --raw-espresso-900: #292524;
+  --raw-espresso-600: #57534E;
+  --raw-espresso-400: #8C8881;
+
+  /* Semantic Accents (Warm Restraint, Zero Purple) */
+  --raw-emerald-bg: #EEFBF3;
+  --raw-emerald-fg: #15803D;
+  --raw-emerald-dot: #16A34A;
+  --raw-emerald-border: #BBF7D0;
+
+  --raw-cobalt-bg: #EFF6FF;
+  --raw-cobalt-fg: #2563EB;
+  --raw-cobalt-border: #BFDBFE;
+  --raw-cobalt-flash: rgba(37, 99, 235, 0.14);
+
+  --raw-amber-bg: #FEF7E6;
+  --raw-amber-fg: #B45309;
+  --raw-amber-dot: #D97706;
+  --raw-amber-border: #FDE68A;
+
+  --raw-crimson-bg: #FEF2F2;
+  --raw-crimson-fg: #DC2626;
+  --raw-crimson-border: #FECACA;
+
+  --raw-honey-bg: #FBF4E4;
+  --raw-honey-fg: #9A5B13;
+  --raw-sage-bg: #EAF6EE;
+  --raw-sage-fg: #1F7A4C;
+  --raw-sky-bg: #EBF3FE;
+  --raw-sky-fg: #2563EB;
+  --raw-clay-bg: #F3EFEA;
+  --raw-clay-fg: #57534E;
+
+  /* Harmonized Chart & Skeleton Primitives (Light) */
+  --raw-bar-emerald: #1F9D55;
+  --raw-bar-cobalt: #3B7DDD;
+  --raw-bar-amber: #D9822B;
+  --raw-skeleton-base: #ECEAE3;
+  --raw-skeleton-shine: #F7F6F2;
+
+  /* ------------------------------------------------------------------------
+     1B. PRIMITIVE LAYER (Warm Espresso Dark)
+     ------------------------------------------------------------------------ */
+  --raw-dark-desk: #121110;
+  --raw-dark-sheet: #1B1A18;
+  --raw-dark-list: #171614;
+  --raw-dark-well: #24221F;
+  --raw-dark-hover: #2D2B27;
+  --raw-dark-btn-soft: #262420;
+  --raw-dark-btn-soft-hover: #322F2A;
+  --raw-dark-btn-soft-border: #3F3B35;
+  --raw-dark-border: #2F2D29;
+  --raw-dark-border-subtle: #252320;
+  --raw-dark-border-hover: #44403B;
+
+  --raw-dark-ink-primary: #F5F4F0;
+  --raw-dark-ink-secondary: #B8B4AC;
+  --raw-dark-ink-muted: #7C7870;
+
+  --raw-dark-emerald-bg: rgba(22, 163, 74, 0.18);
+  --raw-dark-emerald-fg: #4ADE80;
+  --raw-dark-emerald-border: rgba(74, 222, 128, 0.35);
+
+  --raw-dark-cobalt-bg: rgba(37, 99, 235, 0.18);
+  --raw-dark-cobalt-fg: #60A5FA;
+  --raw-dark-cobalt-flash: rgba(96, 165, 250, 0.22);
+
+  --raw-dark-amber-bg: rgba(217, 119, 6, 0.18);
+  --raw-dark-amber-fg: #FBBF24;
+  --raw-dark-crimson-bg: rgba(220, 38, 38, 0.18);
+  --raw-dark-crimson-fg: #F87171;
+  --raw-dark-crimson-border: rgba(248, 113, 113, 0.4);
+
+  --raw-dark-bar-emerald: #4ADE80;
+  --raw-dark-bar-cobalt: #60A5FA;
+  --raw-dark-bar-amber: #FBBF24;
+  --raw-dark-skeleton-base: #24221F;
+  --raw-dark-skeleton-shine: #312E29;
+
+  /* Typography & Scales */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Inter", "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+
+  --fs-micro: 11.5px;
+  --fs-label: 12.5px;
+  --fs-control: 13px;
+  --fs-body: 13.5px;
+  --fs-title: 15px;
+  --fs-headline: 20px;
+  --fs-display: 28px;
+
+  /* Generous Concentric Warm Radii */
+  --radius-sheet: 18px;
+  --radius-card: 16px;
+  --radius-well: 12px;
+  --radius-control: 10px;
+  --radius-sm: 7px;
+  --radius-pill: 999px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+
+  /* Motion */
+  --ease-fast: 140ms ease;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: linear(
+    0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017 19.3%,
+    1.041 21.4%, 1.045 23.8%, 1.014 31.7%, 0.996 40.3%, 1.001 57.5%, 1
+  );
+
+  /* ------------------------------------------------------------------------
+     2. SEMANTIC LAYER (Light Mode Default)
+     ------------------------------------------------------------------------ */
+  --bg-desk: var(--raw-desk);
+  --bg-sheet: var(--raw-white);
+  --bg-list: var(--raw-parchment);
+  --bg-well: var(--raw-well);
+  --bg-hover: var(--raw-hover);
+  --bg-card-active: var(--raw-white);
+  --bg-btn-soft: var(--raw-white);
+  --bg-btn-soft-hover: var(--raw-well);
+  --border-btn-soft: var(--raw-border-stone);
+
+  --ink-primary: var(--raw-espresso-950);
+  --ink-secondary: var(--raw-espresso-600);
+  --ink-muted: var(--raw-espresso-400);
+
+  --border-hairline: var(--raw-border-subtle);
+  --border-control: var(--raw-border-stone);
+  --border-control-hover: var(--raw-border-hover);
+
+  --cta-bg: var(--raw-espresso-950);
+  --cta-hover: var(--raw-espresso-900);
+  --cta-fg: var(--raw-white);
+
+  --status-emerald-bg: var(--raw-emerald-bg);
+  --status-emerald-fg: var(--raw-emerald-fg);
+  --status-emerald-dot: var(--raw-emerald-dot);
+  --status-emerald-border: var(--raw-emerald-border);
+
+  --status-cobalt-bg: var(--raw-cobalt-bg);
+  --status-cobalt-fg: var(--raw-cobalt-fg);
+  --status-cobalt-border: var(--raw-cobalt-border);
+
+  --status-amber-bg: var(--raw-amber-bg);
+  --status-amber-fg: var(--raw-amber-fg);
+  --status-amber-dot: var(--raw-amber-dot);
+  --status-amber-border: var(--raw-amber-border);
+
+  --status-crimson-bg: var(--raw-crimson-bg);
+  --status-crimson-fg: var(--raw-crimson-fg);
+  --status-crimson-border: var(--raw-crimson-border);
+
+  --bar-emerald: var(--raw-bar-emerald);
+  --bar-cobalt: var(--raw-bar-cobalt);
+  --bar-amber: var(--raw-bar-amber);
+
+  --skeleton-base: var(--raw-skeleton-base);
+  --skeleton-shine: var(--raw-skeleton-shine);
+
+  --tile-sage-bg: var(--raw-sage-bg);
+  --tile-sage-fg: var(--raw-sage-fg);
+  --tile-honey-bg: var(--raw-honey-bg);
+  --tile-honey-fg: var(--raw-honey-fg);
+  --tile-sky-bg: var(--raw-sky-bg);
+  --tile-sky-fg: var(--raw-sky-fg);
+  --tile-clay-bg: var(--raw-clay-bg);
+  --tile-clay-fg: var(--raw-clay-fg);
+
+  --selection-flash-bg: var(--raw-cobalt-flash);
+  --focus-outline: var(--raw-espresso-950);
+  --backdrop-scrim: rgba(28, 25, 23, 0.34);
+  --dot-emerald-halo: 0 0 0 3px rgba(22, 163, 74, 0.16);
+  --resizer-hover: rgba(87, 83, 78, 0.36);
+  --scrollbar-thumb: rgba(87, 83, 78, 0.22);
+
+  /* Tactile Warm Paper Shadows */
+  --shadow-sheet:
+    0 0 0 1px rgba(28, 25, 23, 0.055),
+    0 4px 14px rgba(28, 25, 23, 0.04),
+    0 20px 44px -16px rgba(28, 25, 23, 0.08);
+  --shadow-card:
+    0 0 0 1px var(--border-hairline),
+    0 2px 8px rgba(28, 25, 23, 0.028);
+  --shadow-lift:
+    0 0 0 1px rgba(28, 25, 23, 0.06),
+    0 2px 6px rgba(28, 25, 23, 0.045),
+    0 8px 18px -6px rgba(28, 25, 23, 0.06);
+  --shadow-control: 0 1px 2px rgba(28, 25, 23, 0.06), 0 0 0 1px rgba(28, 25, 23, 0.04);
+  --shadow-popover:
+    0 0 0 1px rgba(28, 25, 23, 0.06),
+    0 14px 32px -8px rgba(28, 25, 23, 0.14);
+  --shadow-dark-toast:
+    0 14px 30px -6px rgba(28, 25, 23, 0.34),
+    0 2px 6px rgba(28, 25, 23, 0.16);
+  --shadow-cta: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 1px 2px rgba(0, 0, 0, 0.14);
+  --shadow-keycap: 0 1px 0 var(--border-control), inset 0 -1px 0 rgba(28, 25, 23, 0.05);
+
+  /* Surface Art & Atmospheric Telemetry Gradients */
+  --toast-undo-bg: var(--raw-espresso-950);
+  --toast-undo-fg: var(--raw-white);
+  --pay-pearl-bg: radial-gradient(circle at 80% 25%, rgba(249, 168, 212, 0.44), transparent 48%),
+                  radial-gradient(circle at 18% 82%, rgba(167, 243, 208, 0.34), transparent 52%),
+                  linear-gradient(135deg, #FBFBF9 0%, #F0EFEA 55%, #F5F0F6 100%);
+  --pay-dark-bg: linear-gradient(135deg, #292524 0%, #171514 100%);
+  --pay-amex-bg: linear-gradient(135deg, #E8EEF9 0%, #F7EBE8 100%);
+  --probe-sky-bg: linear-gradient(175deg, #5F82AC 0%, #86A7CB 50%, #A9C2DB 100%);
+  --probe-peak-bg: linear-gradient(175deg, #4B83C3 0%, #71A7E0 50%, #9CC4EC 100%);
+  --probe-night-bg: linear-gradient(175deg, #3D5275 0%, #5B7197 50%, #8194B3 100%);
+
+  /* ------------------------------------------------------------------------
+     3. COMPONENT LAYER
+     ------------------------------------------------------------------------ */
+  --sidebar-width: 236px;
+  --sidebar-collapsed-width: 64px;
+  --desk-pad: 10px;
+  --topbar-height: 52px;
+  --queue-width: 336px;
+  --rail-context-width: 280px;
+  --footer-bar-height: 56px;
+  --focus-main-max-width: 920px;
+  --spec-max-width: 1120px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-desk: var(--raw-dark-desk);
+  --bg-sheet: var(--raw-dark-sheet);
+  --bg-list: var(--raw-dark-list);
+  --bg-well: var(--raw-dark-well);
+  --bg-hover: var(--raw-dark-hover);
+  --bg-card-active: var(--raw-dark-well);
+  --bg-btn-soft: var(--raw-dark-btn-soft);
+  --bg-btn-soft-hover: var(--raw-dark-btn-soft-hover);
+  --border-btn-soft: var(--raw-dark-btn-soft-border);
+
+  --ink-primary: var(--raw-dark-ink-primary);
+  --ink-secondary: var(--raw-dark-ink-secondary);
+  --ink-muted: var(--raw-dark-ink-muted);
+
+  --border-hairline: var(--raw-dark-border-subtle);
+  --border-control: var(--raw-dark-border);
+  --border-control-hover: var(--raw-dark-border-hover);
+
+  --cta-bg: var(--raw-dark-ink-primary);
+  --cta-hover: #E6E4DE;
+  --cta-fg: var(--raw-dark-desk);
+
+  --status-emerald-bg: var(--raw-dark-emerald-bg);
+  --status-emerald-fg: var(--raw-dark-emerald-fg);
+  --status-emerald-border: var(--raw-dark-emerald-border);
+
+  --status-cobalt-bg: var(--raw-dark-cobalt-bg);
+  --status-cobalt-fg: var(--raw-dark-cobalt-fg);
+  --status-amber-bg: var(--raw-dark-amber-bg);
+  --status-amber-fg: var(--raw-dark-amber-fg);
+  --status-crimson-bg: var(--raw-dark-crimson-bg);
+  --status-crimson-fg: var(--raw-dark-crimson-fg);
+  --status-crimson-border: var(--raw-dark-crimson-border);
+
+  --bar-emerald: var(--raw-dark-bar-emerald);
+  --bar-cobalt: var(--raw-dark-bar-cobalt);
+  --bar-amber: var(--raw-dark-bar-amber);
+
+  --skeleton-base: var(--raw-dark-skeleton-base);
+  --skeleton-shine: var(--raw-dark-skeleton-shine);
+
+  --tile-sage-bg: rgba(31, 122, 76, 0.22);
+  --tile-sage-fg: #4ADE80;
+  --tile-honey-bg: rgba(180, 105, 14, 0.22);
+  --tile-honey-fg: #FBBF24;
+  --tile-sky-bg: rgba(37, 99, 235, 0.22);
+  --tile-sky-fg: #60A5FA;
+  --tile-clay-bg: rgba(168, 162, 158, 0.16);
+  --tile-clay-fg: #D6D3D1;
+
+  --selection-flash-bg: var(--raw-dark-cobalt-flash);
+  --focus-outline: var(--raw-dark-ink-primary);
+  --backdrop-scrim: rgba(0, 0, 0, 0.56);
+  --shadow-sheet: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 14px 38px rgba(0, 0, 0, 0.45);
+  --shadow-card:
+    inset 0 1px 0 rgba(255, 255, 255, 0.055),
+    0 0 0 1px var(--border-control),
+    0 4px 14px rgba(0, 0, 0, 0.28);
+  --shadow-lift: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 4px 12px rgba(0, 0, 0, 0.32);
+  --shadow-control: 0 1px 2px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-popover: 0 0 0 1px var(--raw-dark-border), 0 20px 44px rgba(0, 0, 0, 0.55);
+  --shadow-cta: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-keycap: 0 1px 0 rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  --toast-undo-bg: var(--raw-dark-ink-primary);
+  --toast-undo-fg: var(--raw-dark-desk);
+  --pay-pearl-bg: radial-gradient(circle at 80% 25%, rgba(249, 168, 212, 0.2), transparent 50%),
+                  linear-gradient(135deg, #272522, #1D1B19);
+  --pay-amex-bg: linear-gradient(135deg, #242A36, #312524);
+}
+
+@supports not (transition-timing-function: linear(0, 1)) {
+  :root {
+    --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
